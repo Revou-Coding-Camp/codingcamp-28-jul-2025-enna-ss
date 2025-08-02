@@ -1,0 +1,66 @@
+/* Custom CSS untuk memperindah tampilan dan menambahkan responsivitas */
+
+/* Header & Navigasi */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-link {
+    @apply border border-transparent rounded-lg px-4 py-2 transition-colors duration-200;
+}
+.nav-link:hover {
+    @apply border-blue-500 bg-blue-50 text-blue-700;
+}
+
+/* Logo */
+.logo {
+    background-image: url('D:\codingcamp-28-jul-2025-enna-ss\assets\logo at.png'); /* Logo Agrich Textile */
+    background-size: cover;
+    background-position: center;
+}
+
+/* Gambar Banner */ .banner-img {
+    background-image: url('D:\codingcamp-28-jul-2025-enna-ss\assets\atc.png'); /* Gambar gedung perusahaan tekstil */
+    background-size: cover;
+    background-position: center;
+}
+.photo-banner {
+    background-image: url('D:\codingcamp-28-jul-2025-enna-ss\assets\display.png'); /* Gambar pabrik tekstil */
+    background-size: cover;
+    background-position: center;
+}
+
+/* Form Styling */
+.form-input, .form-textarea {
+    @apply w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 transition-shadow duration-200;
+}
+
+/* Tombol */
+.btn-primary {
+    @apply bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors duration-200;
+}
+
+/* Responsive Design (Mobile) */
+@media (max-width: 768px) {
+    .main-header {
+        flex-direction: column;
+        align-items: flex-start;
+        position: static;
+    }
+    nav {
+        flex-direction: column;
+        width: 100%;
+        margin-top: 10px;
+    }
+    .nav-link {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 5px;
+    }
+    
+    .flex-col.md\:flex-row {
+        flex-direction: column;
+    }
+}

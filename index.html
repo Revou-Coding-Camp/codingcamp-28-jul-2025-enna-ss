@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrich Textile</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="main-header p-4 shadow-md bg-white fixed w-full z-10">
+        <div class="logo rounded-full h-[50px] w-[50px]"></div>
+
+        <nav class="flex space-x-4">
+            <a class="nav-link" href="#home">Home</a>
+            <a class="nav-link" href="#our-profile">Our Profile</a>
+            <a class="nav-link" href="#message-us">Message Us</a>
+        </nav>
+    </header>
+
+    <main class="pt-20">
+
+        <section class="p-8" id="home">
+            <h1 class="text-4xl font-bold mb-2">Hi <span id="welcome-speech"></span>, Welcome to Agrich Textile</h1>
+            <p class="text-lg text-gray-600 mb-6">Kami adalah perusahaan tekstil terkemuka yang mengutamakan kualitas dan inovasi.</p>
+            <div class="banner-img h-[500px] w-full rounded-lg shadow-lg"></div>
+        </section>
+
+        <section class="p-8 bg-gray-100" id="our-profile">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-bold mb-2">Our Profile</h2>
+                <p class="text-lg text-gray-600">Mengenal lebih dekat tentang perusahaan kami.</p>
+            </div>
+
+            <div class="photo-banner h-[300px] w-full rounded-lg shadow-lg mb-8"></div>
+
+            <div class="about-company bg-white p-6 rounded-lg shadow-lg mb-8">
+                <h3 class="text-2xl font-semibold mb-4">About Agrich Textile</h3>
+                <p class="text-gray-700">Agrich Textile adalah pelopor dalam industri tekstil modern, 
+                    menggabungkan tradisi pengerjaan tangan dengan teknologi mutakhir. Kami berdedikasi 
+                    untuk memproduksi kain berkualitas tinggi yang inovatif, ramah lingkungan, dan 
+                    memenuhi standar global. Setiap produk kami adalah hasil dari riset mendalam 
+                    dan komitmen terhadap keberlanjutan.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="vision p-6 bg-white rounded-lg shadow-lg">
+                    <h3 class="text-2xl font-semibold mb-4">Vision</h3>
+                    <p class="text-gray-700">Menjadi pemimpin global dalam industri tekstil dengan 
+                    menciptakan produk-produk inovatif yang berkelanjutan dan etis.</p>
+                </div>
+                <div class="mission p-6 bg-white rounded-lg shadow-lg">
+                    <h3 class="text-2xl font-semibold mb-4">Mission</h3>
+                    <ul class="list-disc list-inside text-gray-700">
+                        <li>Memastikan kualitas terbaik di setiap serat kain yang kami produksi.</li>
+                        <li>Mengintegrasikan teknologi hijau untuk mengurangi dampak lingkungan.</li>
+                        <li>Membina hubungan yang kuat dengan pelanggan dan mitra.</li>
+                        <li>Terus berinovasi untuk memenuhi kebutuhan pasar yang dinamis.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="p-8 bg-gray-100" id="message-us">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-bold mb-2">Message Us</h2>
+                <p class="text-lg text-gray-600">Silakan isi formulir di bawah ini untuk menghubungi kami.</p>
+            </div>
+
+            <div class="flex flex-col md:flex-row gap-8">
+                <form class="flex-1 bg-white p-6 rounded-lg shadow-lg" id="message-form">
+                    <div class="mb-4">
+                        <label for="name-input" class="block text-gray-700 font-medium mb-1">Name:</label>
+                        <input class="form-input" type="text" id="name-input" name="name" required>
+                    </div>
+                    <div class="mb-4">
+                        <label for="email-input" class="block text-gray-700 font-medium mb-1">Email:</label>
+                        <input class="form-input" type="email" id="email-input" name="email" required>
+                    </div>
+                    <div class="mb-4">
+                        <label for="phone-input" class="block text-gray-700 font-medium mb-1">No. HP:</label>
+                        <input class="form-input" type="tel" id="phone-input" name="phone">
+                    </div>
+                    <div class="mb-6">
+                        <label for="message-input" class="block text-gray-700 font-medium mb-1">Message:</label>
+                        <textarea class="form-textarea" id="message-input" name="message" rows="4" required></textarea>
+                    </div>
+                    <button class="btn-primary" type="button" onclick="validateForm()">Send Message</button>
+                </form>
+
+                <aside class="flex-1 min-h-[100px] rounded-lg bg-white p-6 shadow-lg">
+                    <h3 class="text-2xl font-semibold mb-4">Your Inquiry</h3>
+                    <p id="result-form" class="text-gray-700 whitespace-pre-wrap"></p>
+                </aside>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="text-center p-6 bg-gray-800 text-white">
+        <p>&copy; 2025 Agrich Textile. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
